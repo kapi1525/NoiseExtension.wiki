@@ -1,0 +1,16 @@
+{
+    "project": {
+        "name": "Noise",
+        "output-path": "out",
+        "temp-path": "temp",
+        "default-file": "Home.md"
+    },
+
+    "menu": [
+        ["Home", "Home.md"]
+    ],
+
+    "files": [
+        "Home.md"
+    ]
+}

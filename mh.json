@@ -7,10 +7,43 @@
     },
 
     "menu": [
-        ["Home", "Home.md"]
+        ["Home", "Home.md"],
+
+        ["Actions", [
+            ["Set seed", "TODO.md"],
+            ["Noise", [
+                ["Set Noise type", "TODO.md"],
+                ["Set Noise frequency", "TODO.md"]
+            ]],
+            ["Fractal", [
+                ["Set fractal type", "TODO.md"],
+                ["Set fractal octaves", "TODO.md"],
+                ["Set fractal lacunarity", "TODO.md"],
+                ["Set fractal weighted strength", "TODO.md"],
+                ["Set fractal PingPong strength", "TODO.md"]
+            ]],
+            ["Cellular", [
+                ["Set cellular distance function", "TODO.md"],
+                ["Set cellular return type", "TODO.md"],
+                ["Set cellular jitter", "TODO.md"]
+            ]]
+        ]],
+
+        ["Conditions", [
+            
+        ]],
+
+        ["Expressions", [
+            
+        ]],
+
+        ["Examples", [
+
+        ]]
     ],
 
     "files": [
-        "Home.md"
+        "Home.md",
+        "TODO.md"
     ]
 }

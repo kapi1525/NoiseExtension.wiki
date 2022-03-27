@@ -1,4 +1,3 @@
 Welcome 
 to
-the
-NoiseExtension wiki!
+the NoiseExtension wiki!

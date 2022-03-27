@@ -1,3 +1,2 @@
 Welcome 
-to
-the NoiseExtension wiki!
+to the NoiseExtension wiki!

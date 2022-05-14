@@ -1,0 +1,19 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+
+  <HEAD>
+  </HEAD>
+
+  <BODY>
+    <OBJECT type="text/site properties">
+    </OBJECT>
+
+    <UL>
+      <LI><OBJECT type="text/sitemap">
+          <param name="Name" value="test"/>
+          <param name="Local" value="Home.html"/>
+      </OBJECT></LI>
+
+    </UL>
+  </BODY>
+</HTML>

@@ -1,4 +1,2 @@
 
-# Conditions
-
 ## None

@@ -1,8 +1,4 @@
 
-# Expressions
-
-
-
 ## Get current seed
 
 ## Convert string to seed

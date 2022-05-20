@@ -2,7 +2,6 @@
 ; <3 https://www.nongnu.org/chmspec/latest
 
 
-; Do not modify [OPTIONS] section!
 [OPTIONS]
 Auto Index=Yes
 Binary TOC=Yes
@@ -15,30 +14,9 @@ Title=Noise
 
 
 [WINDOWS]
-; Cheatsheet from https://www.nongnu.org/chmspec/latest/INI.html#HHP_WINDOWS
-; 1 	The title bar text.
-; 2 	The TOC file.
-; 3 	The Index file.
-; 4 	The Default file.
-; 5 	The file shown when the Home button is pressed.
-; 6 	The file shown when the Jump 1 button is pressed.
-; 7 	The text of the Jump 1 button.
-; 8 	The file shown when the Jump 2 button is pressed.
-; 9 	The text of the Jump 2 button.
-; 10 	A bit feild of navigation pane styles.
-; 11 	Width of the navigation pane in pixels.
-; 12 	A bit field of the buttons to show.
-; 13 	Initial position of the window on the screen: [left, top, right, bottom].
-; 14 	Style Flags. As set in the Win32 SetWindowLong & CreateWindow APIs.
-; 15 	Extended Style Flags. As set in the Win32 SetWindowLong & CreateWindowEx APIs.
-; 16 	Window show state. As set in the Win32 ShowWindow API. SW_HIDE works well - don't use it. The following are buggy in HH 1.31: SW_SHOWMINIMIZED, SW_MINIMIZE, SW_SHOWMINNOACTIVE - grey toolbars, no nav pane or HTML display when unminimized; SW_MAXIMIZE - maximizes the navigation pane, if present; SW_FORCEMINIMIZE - works same as SW_HIDE, when should just minimize.
-; 17 	Whether or not the navigation pane is initially closed. 1 = closed, 0 = open
-; 18 	The default navigation pane. 0 = TOC, 1 = Index, 2 = Search, 3 = Favorites, 4 = History (not implemented by HH), 5 = Author, 11-19 = Custom panes.
-; 19 	Where the navigation pane tabs should be. 0 = Top, 1 = Left, 2 = Bottom & anything else makes the tabs appear to be behind the pane on Win95.
-; 20 	ID to send in WM_NOTIFY messages.
 main="Noise Extension Help","Noise.hhc",,"Home.html","Home.html",,,,,0x10062520,275,0x0000384E,[64,64,864,664],,,,0,0,0,0
 
-; Add every file used in help file here, first is default one.
-; NOTE: Use html extension since md files are converted to html.
+; Do not modify!!!!!! FILES section should be last as entries to it are added by compile.sh
 [FILES]
-test.html
+./Home.html
+./Home.html

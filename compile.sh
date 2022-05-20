@@ -1,0 +1,22 @@
+# /bin/sh
+
+# Convert all md files to html and compile to chm
+
+
+mkdir temp
+cp Noise.hhc temp/Noise.hhc
+cp Noise.hhp temp/Noise.hhp
+
+FILES="./*.md"
+
+
+for f in $FILES
+do
+  echo "$f"
+  pandoc -s "$f" -o "temp/${f%.*}.html"
+  echo "${f%.*}.html" >> temp/Noise.hhp
+done
+
+cd temp
+
+chmcmd Noise.hhp

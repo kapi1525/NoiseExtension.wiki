@@ -20,3 +20,5 @@ done
 cd temp
 
 chmcmd Noise.hhp
+
+cd ..

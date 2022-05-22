@@ -3,7 +3,7 @@
 # Convert all md files to html and compile to chm
 
 
-rm -r temp
+rm -rf temp
 mkdir temp
 cp Noise.hhc temp/Noise.hhc
 cp Noise.hhp temp/Noise.hhp

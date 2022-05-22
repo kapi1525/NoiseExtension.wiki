@@ -1,4 +1,5 @@
-# /bin/sh
+#!/bin/sh
+
 
 # Convert all md files to html and compile to chm
 

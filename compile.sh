@@ -3,12 +3,15 @@
 # Convert all md files to html and compile to chm
 
 
+rm -r temp
 mkdir temp
 cp Noise.hhc temp/Noise.hhc
 cp Noise.hhp temp/Noise.hhp
 
 FILES="./*.md"
 
+
+echo Converting md to html...
 
 for f in $FILES
 do
@@ -20,6 +23,10 @@ done
 
 cd temp
 
+echo
+echo Running compiler...
+
 chmcmd Noise.hhp
+
 
 cd ..

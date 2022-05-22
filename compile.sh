@@ -13,7 +13,7 @@ FILES="./*.md"
 for f in $FILES
 do
   echo "$f"
-  pandoc -s "$f" -o "temp/${f%.*}.html"
+  pandoc -s "$f" -o "temp/${f%.*}.html" --metadata title="Noise Extension Help File."
   sed -i "s|.md|.html|g" "temp/${f%.*}.html"
   echo "${f%.*}.html" >> temp/Noise.hhp
 done

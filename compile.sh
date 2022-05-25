@@ -18,7 +18,12 @@ for f in $FILES
 do
   echo "$f"
   # TODO: Stop using pandoc with -s flag, include custom html body and css instead.
-  pandoc -s "$f" -o "temp/${f%.*}.html" --metadata title="Noise Extension Help File."
+
+  input="$f"
+  file_name="${input##*/}"
+  file="${file_name%.*}"
+
+  pandoc -s "$f" -o "temp/${f%.*}.html" --metadata title="Noise Extension - $file"
   sed -i "s|.md|.html|g" "temp/${f%.*}.html"
   echo "${f%.*}.html" >> temp/Noise.hhp
 done

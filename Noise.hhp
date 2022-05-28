@@ -4,7 +4,7 @@
 
 [OPTIONS]
 Auto Index=Yes
-Binary TOC=Yes
+Binary TOC=No
 Compiled File=Noise.chm
 Contents File=Noise.hhc
 Default Window=main

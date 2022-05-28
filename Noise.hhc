@@ -1,6 +1,10 @@
 <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
-<HTML>
 
+<!-- DO NOT CLOSE <LI> TAGS!!!  Tt breaks some things on Windows -->
+<!-- Cheatsheet: https://www.nongnu.org/chmspec/latest/Sitemap.html#HHC -->
+
+
+<HTML>
   <HEAD>
   </HEAD>
 
@@ -40,9 +44,7 @@
                   <param name="Local" value="Expressions.html"/>
                 </OBJECT>
             </UL>
-
         </UL>
-
     </UL>
   </BODY>
 </HTML>

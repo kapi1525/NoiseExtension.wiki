@@ -1,0 +1,3 @@
+
+To update your existing project to Noise Object v0.9.0 from older version, you will need to set object [properties to default values](Properties.md).
+This is necesary because v0.9.0 added new properties that can control any Noise parameter without any events, this is handy but DarkEdif sdk which Noise Object uses is still not finished and updating properties to newer versions in not yet implemented. This results in corrupted properties when extension changes them.

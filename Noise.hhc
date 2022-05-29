@@ -50,6 +50,11 @@
               <param name="Local" value="Properties.html"/>
             </OBJECT>
 
+          <LI><OBJECT type="text/sitemap">
+              <param name="Name" value="Properties"/>
+              <param name="Local" value="Updating to v0.9.0.html"/>
+            </OBJECT>
+
         </UL>
     </UL>
   </BODY>

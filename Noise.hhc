@@ -51,8 +51,8 @@
             </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
-              <param name="Name" value="Updating to v0.9.0"/>
-              <param name="Local" value="Updating to v0.9.0.html"/>
+              <param name="Name" value="Updating to newer versions"/>
+              <param name="Local" value="Updating to newer versions.html"/>
             </OBJECT>
 
         </UL>

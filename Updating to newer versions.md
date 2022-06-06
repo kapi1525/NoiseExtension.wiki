@@ -4,6 +4,7 @@
 Some versions may be semi-incompatible with older versions, like v0.9.0.
 This page will document some little things you need to do to update your old projects to newer versions.
 
+
 ## Updating to v0.9.0
 
 In v0.9.0 object properties were added, now you can modify every noise parameter without any events.

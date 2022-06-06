@@ -23,10 +23,10 @@ do
   file_name="${input##*/}"
   file="${file_name%.*}"
 
-  pandoc -s "$f" -o "temp/${f%.*}.html" --metadata title="Noise Extension - $file"
+  pandoc -s "$f" -o "temp/${f%.*}" --metadata title="Noise Extension - $file"
   # sed -i "s|.md|.html|g" "temp/${f%.*}.html"
   # cat "temp/${f%.*}.html" | awk '/<a href=".{1,}#/ {  }'
-  echo "${f%.*}.html" >> temp/Noise.hhp
+  echo "${f%.*}" >> temp/Noise.hhp
 done
 
 cd temp

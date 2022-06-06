@@ -91,16 +91,16 @@ Returns noise value in range from -1.0 - 1.0 for specified 1D coordinates.
 
 ## Current Noise type
 
-Returns current noise type. Look here: [Noise types](Expressions.md/#noise-types).
+Returns current noise type. Look here: [Noise types](Expressions#noise-types).
 
 ## Current fractal type
 
-Returns current noise type. Look here: [Fractal types](Expressions.md/#fractal-types).
+Returns current noise type. Look here: [Fractal types](Expressions#fractal-types).
 
 ## Current cellular distance function
 
-Returns current noise type. Look here: [Cellular distance functions](Expressions.md/#cellular-distance-functions).
+Returns current noise type. Look here: [Cellular distance functions](Expressions#cellular-distance-functions).
 
 ## Current cellular return type
 
-Returns current noise type. Look here: [Cellular return types](Expressions.md/#cellular-return-types).
+Returns current noise type. Look here: [Cellular return types](Expressions#cellular-return-types).

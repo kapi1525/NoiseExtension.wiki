@@ -9,14 +9,14 @@ Default: "1337"
 Type: String
 
 
-String that is converted to a number using [String to seed](Expressions.md#convert-string-to-seed) expression.
+String that is converted to a number using [String to seed](Expressions#convert-string-to-seed) expression.
 
 ### Noise type
 
 Default: OpenSimplex2
 
 
-Noise algorythm used to generate noise values. See [Noise types](Expressions.md#noise-types) for possible options.
+Noise algorythm used to generate noise values. See [Noise types](Expressions#noise-types) for possible options.
 
 ### Noise frequency
 
@@ -36,7 +36,7 @@ Noise frequency controls how much noise is\"zoomed in\".
 Default: None
 
 
-Method for combining octaves into a fractal. See [Fractal types](Expressions.md#fractal-types) for possible options.
+Method for combining octaves into a fractal. See [Fractal types](Expressions#fractal-types) for possible options.
 
 ### Fractal octaves
 
@@ -76,7 +76,7 @@ Default: 2.0
 Type: Float
 
 
-[PingPong](Expressions.md#pingpong) fractal type strength.
+[PingPong](Expressions#pingpong) fractal type strength.
 
 
 ## Cellular
@@ -86,14 +86,14 @@ Type: Float
 Default: EuclideanSq
 
 
-Function used to create a cell for a given point. Only noise type cellular. See [Cellular distance functions](Expressions.md#cellular-distance-functions) for possible options.
+Function used to create a cell for a given point. Only noise type cellular. See [Cellular distance functions](Expressions#cellular-distance-functions) for possible options.
 
 ### Cellular return type
 
 Default: Distance
 
 
-Controls what cellular function returns. See [Cellular return types](Expressions.md#cellular-return-types) for possible options.
+Controls what cellular function returns. See [Cellular return types](Expressions#cellular-return-types) for possible options.
 
 ### Cellular jitter
 

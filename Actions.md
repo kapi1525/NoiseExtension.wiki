@@ -19,7 +19,7 @@ Sets current noise type, noise type is represented as a number, take a look at [
 Default: 0.01
 
 
-Sets current noise frequency. Noise frequency controlls how much "zoomed out" generated noise is.
+Sets current noise frequency. Noise frequency controls how much "zoomed out" generated noise is.
 Bigger values - more "zoomed out", smaller - more "zoomed in".
 
 

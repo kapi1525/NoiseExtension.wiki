@@ -16,7 +16,7 @@ String that is converted to a number using [String to seed](Expressions#convert-
 Default: OpenSimplex2
 
 
-Noise algorythm used to generate noise values. See [Noise types](Expressions#noise-types) for possible options.
+Noise algorithm used to generate noise values. See [Noise types](Expressions#noise-types) for possible options.
 
 ### Noise frequency
 

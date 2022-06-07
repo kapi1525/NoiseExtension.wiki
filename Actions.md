@@ -9,10 +9,10 @@ Sets current seed to provided number, use [Convert string to seed](Expressions/#
 
 ## Set Noise type
 
-Default: [OpenSimplex2](Expressions/#opensimplex2) (0)
+Default: [OpenSimplex2](Constants#opensimplex2) (0)
 
 
-Sets current noise type, noise type is represented as a number, take a look at [noise type expressions](Expressions#noise-types) to see possible inputs.
+Sets current noise type, noise type is represented as a number, take a look at [noise type expressions](Constants#noise-types) to see possible inputs.
 
 ## Set Noise frequency
 

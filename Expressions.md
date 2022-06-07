@@ -31,76 +31,18 @@ Returns noise value in range from -1.0 - 1.0 for specified 1D coordinates.
 ## Get looping Noise 1D
 
 
-
-## Noise types
-
-### OpenSimplex2
-
-### OpenSimplex2S
-
-### Cellular
-
-### Perlin
-
-### ValueCubic
-
-### Value
-
-
-
-## Fractal types
-
-### None
-
-### FBm
-
-### Rigid
-
-### PingPong
-
-
-
-## Cellular distance functions
-
-### Euclidean
-
-### EuclideanSq
-
-### Manhattan
-
-### Hybrid
-
-
-
-## Cellular return types
-
-### CellValue
-
-### Distance
-
-### Distance2
-
-### Distance2Add
-
-### Distance2Sub
-
-### Distance2Mul
-
-### Distance2Div
-
-
 ## Current Noise type
 
-Returns current noise type. Look here: [Noise types](Expressions#noise-types).
+Returns current noise type. Look here: [Noise types](Constants#noise-types).
 
 ## Current fractal type
 
-Returns current noise type. Look here: [Fractal types](Expressions#fractal-types).
+Returns current noise type. Look here: [Fractal types](Constants#fractal-types).
 
 ## Current cellular distance function
 
-Returns current noise type. Look here: [Cellular distance functions](Expressions#cellular-distance-functions).
+Returns current noise type. Look here: [Cellular distance functions](Constants#cellular-distance-functions).
 
 ## Current cellular return type
 
-Returns current noise type. Look here: [Cellular return types](Expressions#cellular-return-types).
+Returns current noise type. Look here: [Cellular return types](Constants#cellular-return-types).

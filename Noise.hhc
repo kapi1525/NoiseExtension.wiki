@@ -1,7 +1,7 @@
 <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
 
 <!-- DO NOT CLOSE <LI> TAGS!!!  It breaks some things on Windows -->
-<!-- Cheatsheet: https://www.nongnu.org/chmspec/latest/Sitemap.html#HHC -->
+<!-- Cheat sheet: https://www.nongnu.org/chmspec/latest/Sitemap.html#HHC -->
 
 
 <HTML>
@@ -35,15 +35,15 @@
                 </OBJECT>
 
               <LI><OBJECT type="text/sitemap">
-                  <param name="Name" value="Conditions"/>
-                  <param name="Local" value="Conditions"/>
-                </OBJECT>
-
-              <LI><OBJECT type="text/sitemap">
                   <param name="Name" value="Expressions"/>
                   <param name="Local" value="Expressions"/>
                 </OBJECT>
             </UL>
+            
+          <LI><OBJECT type="text/sitemap">
+              <param name="Name" value="Constants"/>
+              <param name="Local" value="Constants"/>
+            </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
               <param name="Name" value="Properties"/>

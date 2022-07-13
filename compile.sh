@@ -30,6 +30,7 @@ do
   echo "${f%.*}" >> temp/Noise.hhp
 done
 
+# TODO FIX THIS
 for f in $IMG_FILES
 do
   echo "$f"

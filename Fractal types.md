@@ -14,13 +14,6 @@
 ![Rigid fractal type screenshot with default noise settings](img/FractalTypes/Rigid.png)
 
 
-## Perlin
-
-![Perlin fractal type screenshot with default noise settings](img/FractalTypes/Perlin.png)
-
-
-<!--
 ## PingPong
 
 ![PingPong fractal type screenshot with default noise settings](img/FractalTypes/PingPong.png)
--->

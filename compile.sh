@@ -33,8 +33,8 @@ done
 for f in $IMG_FILES
 do
   echo "$f"
-  
-  echo "${f%.*}" >> temp/Noise.hhp
+
+  echo "$f" >> temp/Noise.hhp
 done
 
 

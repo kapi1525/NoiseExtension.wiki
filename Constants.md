@@ -1,16 +1,4 @@
 
-## Fractal types
-
-### None
-
-### FBm
-
-### Rigid
-
-### PingPong
-
-
-
 ## Cellular distance functions
 
 ### Euclidean

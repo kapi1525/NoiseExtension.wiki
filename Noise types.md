@@ -27,3 +27,4 @@
 ## Value
 
 ![Value noise type screenshot with default noise settings](img/Value.png)
+

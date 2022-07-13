@@ -1,7 +1,7 @@
 
 ## None
 
-![None fractal type screenshot with default noise settings](img/NoiseTypes/OpenSimplex2S.png)
+![None fractal type screenshot with default noise settings](img/NoiseTypes/OpenSimplex2.png)
 
 
 ## FBm

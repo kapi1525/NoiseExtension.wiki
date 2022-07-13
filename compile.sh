@@ -10,6 +10,7 @@ cp Noise.hhc temp/Noise.hhc
 cp Noise.hhp temp/Noise.hhp
 
 FILES="./*.md"
+IMG_FILES="./img/*"
 
 
 echo Converting md to html...
@@ -28,6 +29,14 @@ do
   # cat "temp/${f%.*}.html" | awk '/<a href=".{1,}#/ {  }'
   echo "${f%.*}" >> temp/Noise.hhp
 done
+
+for f in $IMG_FILES
+do
+  echo "$f"
+  
+  echo "${f%.*}" >> temp/Noise.hhp
+done
+
 
 cd temp
 

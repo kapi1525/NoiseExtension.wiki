@@ -44,6 +44,11 @@
               <param name="Name" value="Constants"/>
               <param name="Local" value="Constants"/>
             </OBJECT>
+            
+          <LI><OBJECT type="text/sitemap">
+            <param name="Name" value="Noise types"/>
+            <param name="Local" value="Noise types"/>
+            </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
               <param name="Name" value="Properties"/>

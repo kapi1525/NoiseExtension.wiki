@@ -13,7 +13,7 @@ Automaticaly converted to a number using ["Convert string to seed" expression](E
 
 ### Noise type
 
-Default: OpenSimplex2 (0)
+Default: [OpenSimplex2](<Noise types//#opensimplex2>) (0)
 
 Type: Combobox
 
@@ -27,7 +27,11 @@ Default: 0.01
 
 Type: Float
 
+Noise frequency constols how much "zoomed in" or "zoomed out" are noise values.
 
+
+
+---
 
 ## Fractals
 
@@ -37,6 +41,9 @@ Default: None (0)
 
 Type: Combobox
 
+Method for combining octaves (noise layers) into a fractal.
+Look [here](<Fractal types//>) for more info about avaiable options.
+
 
 ### Fractal octaves
 
@@ -44,12 +51,16 @@ Default: 3
 
 Type: Integer
 
+Number of octaves (noise layers) used to create a fractal.
+
 
 ### Fractal lacunarity
 
 Default: 2.0
 
 Type: Float
+
+[Frequency](#noise-frequency) multiplier for octaves (noise layers).
 
 
 ### Fractal gain
@@ -74,6 +85,8 @@ Type: Float
 
 
 
+---
+
 ## Cellular
 
 ### Cellular distance function
@@ -97,6 +110,8 @@ Default: 1.0
 Type: Float
 
 
+
+---
 
 ## Other
 

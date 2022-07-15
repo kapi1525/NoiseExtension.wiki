@@ -39,27 +39,33 @@
                   <param name="Local" value="Expressions.html"/>
                 </OBJECT>
             </UL>
-            
-          <LI><OBJECT type="text/sitemap">
-              <param name="Name" value="Constants"/>
-              <param name="Local" value="Constants.html"/>
-            </OBJECT>
-            
+
+
           <LI><OBJECT type="text/sitemap">
             <param name="Name" value="Noise types"/>
             <param name="Local" value="Noise types.html"/>
             </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
-              <param name="Name" value="Properties"/>
-              <param name="Local" value="Properties.html"/>
+            <param name="Name" value="Fractal types"/>
+            <param name="Local" value="Fractal types.html"/>
             </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
-              <param name="Name" value="Updating to newer versions"/>
-              <param name="Local" value="Updating to newer versions.html"/>
+            <param name="Name" value="Cellular distance functions"/>
+            <param name="Local" value="Cellular distance functions.html"/>
             </OBJECT>
 
+          <LI><OBJECT type="text/sitemap">
+            <param name="Name" value="Cellular return types"/>
+            <param name="Local" value="Cellular return types.html"/>
+            </OBJECT>
+
+
+          <LI><OBJECT type="text/sitemap">
+              <param name="Name" value="Properties"/>
+              <param name="Local" value="Properties.html"/>
+            </OBJECT>
         </UL>
     </UL>
   </BODY>

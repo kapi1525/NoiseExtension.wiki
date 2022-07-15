@@ -21,7 +21,7 @@
         <UL>
           <LI><OBJECT type="text/sitemap">
               <param name="Name" value="Home"/>
-              <param name="Local" value="Home"/>
+              <param name="Local" value="Home.html"/>
             </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
@@ -31,33 +31,33 @@
             <UL>
               <LI><OBJECT type="text/sitemap">
                   <param name="Name" value="Actions"/>
-                  <param name="Local" value="Actions"/>
+                  <param name="Local" value="Actions.html"/>
                 </OBJECT>
 
               <LI><OBJECT type="text/sitemap">
                   <param name="Name" value="Expressions"/>
-                  <param name="Local" value="Expressions"/>
+                  <param name="Local" value="Expressions.html"/>
                 </OBJECT>
             </UL>
             
           <LI><OBJECT type="text/sitemap">
               <param name="Name" value="Constants"/>
-              <param name="Local" value="Constants"/>
+              <param name="Local" value="Constants.html"/>
             </OBJECT>
             
           <LI><OBJECT type="text/sitemap">
             <param name="Name" value="Noise types"/>
-            <param name="Local" value="Noise types"/>
+            <param name="Local" value="Noise types.html"/>
             </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
               <param name="Name" value="Properties"/>
-              <param name="Local" value="Properties"/>
+              <param name="Local" value="Properties.html"/>
             </OBJECT>
 
           <LI><OBJECT type="text/sitemap">
               <param name="Name" value="Updating to newer versions"/>
-              <param name="Local" value="Updating to newer versions"/>
+              <param name="Local" value="Updating to newer versions.html"/>
             </OBJECT>
 
         </UL>

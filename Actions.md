@@ -4,15 +4,16 @@
 Default: 1337
 
 
-Sets current seed to provided number, use [Convert string to seed](Expressions////#convert-string-to-seed) expression to convert a text to a number.
+Sets current seed to provided number, use [Convert string to seed]() expression to convert a text to a number.
 
 
 ## Set Noise type
 
-Default: [OpenSimplex2](Constants////#opensimplex2) (0)
+Default: [OpenSimplex2]() (0)
 
 
-Sets current noise type, noise type is represented as a number, take a look at [noise type expressions](Constants////#noise-types) to see possible inputs.
+Sets current noise type, noise type is represented as a number, take a look at [noise type expressions]() to see possible inputs.
+
 
 ## Set Noise frequency
 

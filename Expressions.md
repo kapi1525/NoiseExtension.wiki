@@ -33,16 +33,16 @@ Returns noise value in range from -1.0 - 1.0 for specified 1D coordinates.
 
 ## Current Noise type
 
-Returns current noise type. Look here: [Noise types](Constants#noise-types).
+Returns current noise type. Look here: [Noise types]().
 
 ## Current fractal type
 
-Returns current noise type. Look here: [Fractal types](Constants#fractal-types).
+Returns current noise type. Look here: [Fractal types]().
 
 ## Current cellular distance function
 
-Returns current noise type. Look here: [Cellular distance functions](Constants#cellular-distance-functions).
+Returns current noise type. Look here: [Cellular distance functions]().
 
 ## Current cellular return type
 
-Returns current noise type. Look here: [Cellular return types](Constants#cellular-return-types).
+Returns current noise type. Look here: [Cellular return types]().

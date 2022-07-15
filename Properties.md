@@ -69,6 +69,8 @@ Default: 0.5
 
 Type: Float
 
+Relative strength of noise from each octave compare to the last.
+
 
 ### Fractal weighted strength
 
@@ -76,12 +78,18 @@ Default: 0.0
 
 Type: Float
 
+Weight for octaves, higher values decreases impact of higher octaves.
+
+Note: Kepp input between 0.0 and 1.0, or noise values may be outside -1.0 and 1.0 range.
+
 
 ### Fractal PingPong strength
 
 Default: 2.0
 
 Type: Float
+
+PingPong fractal type strength.
 
 
 
@@ -91,16 +99,24 @@ Type: Float
 
 ### Cellular distance function
 
-Default: EuclideanSq (1)
+Default: [EuclideanSq](<Cellular distance functions//#euclideansq>) (1)
 
 Type: Combobox
+
+Function used to create a cell for a given point.
+
+Note: Only works with noise type [cellular](<Noise types//#cellular>), no effect otherwise.
 
 
 ### Cellular return type
 
-Default: Distance (1)
+Default: [Distance](<Cellular return types//#distance>) (1)
 
 Type: Combobox
+
+Controls what cellular function returns.
+
+Note: Only works with noise type [cellular](<Noise types//#cellular>), no effect otherwise.
 
 
 ### Cellular jitter
@@ -108,6 +124,8 @@ Type: Combobox
 Default: 1.0
 
 Type: Float
+
+Max distance cell point can move from grid position.
 
 
 

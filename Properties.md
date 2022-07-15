@@ -18,7 +18,7 @@ Default: OpenSimplex2 (0)
 Type: Combobox
 
 Algorithm used to generate noise values.
-Look [here](Noise types//) for more info about avaiable options.
+Look [here](<Noise types//>) for more info about avaiable options.
 
 
 ### Noise frequency

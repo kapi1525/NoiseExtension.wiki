@@ -8,17 +8,17 @@ Default: 1337
 Type: String (Integer)
 
 Seed used to generate noise values.
-Automaticaly converted to a number using ["Convert string to seed" expression](Expressions//#convert-string-to-seed).
+Automaticaly converted to a number using ["Convert string to seed" expression](Expressions#convert-string-to-seed).
 
 
 ### Noise type
 
-Default: [OpenSimplex2](<Noise types//#opensimplex2>) (0)
+Default: [OpenSimplex2](<Noise types#opensimplex2>) (0)
 
 Type: Combobox
 
 Algorithm used to generate noise values.
-Look [here](<Noise types//>) for more info about avaiable options.
+Look [here](<Noise types#>) for more info about avaiable options.
 
 
 ### Noise frequency
@@ -42,7 +42,7 @@ Default: None (0)
 Type: Combobox
 
 Method for combining octaves (noise layers) into a fractal.
-Look [here](<Fractal types//>) for more info about avaiable options.
+Look [here](<Fractal types#>) for more info about avaiable options.
 
 
 ### Fractal octaves
@@ -99,24 +99,24 @@ PingPong fractal type strength.
 
 ### Cellular distance function
 
-Default: [EuclideanSq](<Cellular distance functions//#euclideansq>) (1)
+Default: [EuclideanSq](<Cellular distance functions#euclideansq>) (1)
 
 Type: Combobox
 
 Function used to create a cell for a given point.
 
-Note: Only works with noise type [cellular](<Noise types//#cellular>), no effect otherwise.
+Note: Only works with noise type [cellular](<Noise types#cellular>), no effect otherwise.
 
 
 ### Cellular return type
 
-Default: [Distance](<Cellular return types//#distance>) (1)
+Default: [Distance](<Cellular return types#distance>) (1)
 
 Type: Combobox
 
 Controls what cellular function returns.
 
-Note: Only works with noise type [cellular](<Noise types//#cellular>), no effect otherwise.
+Note: Only works with noise type [cellular](<Noise types#cellular>), no effect otherwise.
 
 
 ### Cellular jitter

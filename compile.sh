@@ -33,9 +33,10 @@ do
     echo "    $file_path"
     pandoc "$file_path" --output "$TEMP_PATH/$file_name.html" --metadata title="Noise - $file_name" --standalone
 
-    # // is repleaced with .html/ in help file
-    # this is both dumb and genius way of solfing this problem
-    sed -i "s|//|.html|g" "$TEMP_PATH/$file_name.html"
+    # Find and add .html to every link
+    # Never again...
+    # sed is pain...
+    sed -i 's;(<a href=".+)(#.*">);\1.html\2;' -r "$TEMP_PATH/$file_name.html"
 
     # Add files to html help project
     echo "$file_name.html" >> "$TEMP_PATH/Noise.hhp"

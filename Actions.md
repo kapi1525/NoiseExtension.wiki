@@ -4,7 +4,7 @@
 Default: 1337
 
 
-Sets current seed to provided number, use [Convert string to seed](Expressions/#convert-string-to-seed) expression to convert a text to a number.
+Sets current seed to provided number, use [Convert string to seed](Expressions<asd>/#convert-string-to-seed) expression to convert a text to a number.
 
 
 ## Set Noise type

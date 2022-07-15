@@ -3,104 +3,106 @@
 
 ### Seed
 
-Default: "1337"
+Default: 1337
 
+Type: String (Integer)
 
-Type: String
+Seed used to generate noise values.
+Automaticaly converted to a number using ["Convert string to seed" expression](Expressions//#convert-string-to-seed).
 
-
-String that is converted to a number using [String to seed]() expression.
 
 ### Noise type
 
-Default: OpenSimplex2
+Default: OpenSimplex2 (0)
 
+Type: Combobox
 
-Noise algorithm used to generate noise values. See [Noise types]() for possible options.
+Algorithm used to generate noise values.
+Look [here](Noise types//) for more info about avaiable options.
+
 
 ### Noise frequency
 
 Default: 0.01
 
-
 Type: Float
 
-
-Noise frequency controls how much noise is\"zoomed in\".
 
 
 ## Fractals
 
 ### Fractal type
 
-Default: None
+Default: None (0)
 
+Type: Combobox
 
-Method for combining octaves into a fractal. See [Fractal types]() for possible options.
 
 ### Fractal octaves
 
 Default: 3
 
+Type: Integer
 
-Type: Int
-
-
-Number of noise layers (octaves) used to create a fractal.
 
 ### Fractal lacunarity
 
 Default: 2.0
 
-
 Type: Float
 
 
-Frequency multiplayer for octaves.
+### Fractal gain
+
+Default: 0.5
+
+Type: Float
+
 
 ### Fractal weighted strength
 
 Default: 0.0
 
+Type: Float
 
-Type: Int
-
-
-Weight for octaves, higher values decrease impact of higher octaves. Keep input between 0.0 and 1.0 otherwise Noise output may be outside -1.0 and 1.0 range.
 
 ### Fractal PingPong strength
 
 Default: 2.0
 
-
 Type: Float
 
-
-[PingPong]() fractal type strength.
 
 
 ## Cellular
 
 ### Cellular distance function
 
-Default: EuclideanSq
+Default: EuclideanSq (1)
 
+Type: Combobox
 
-Function used to create a cell for a given point. Only noise type cellular. See [Cellular distance functions]() for possible options.
 
 ### Cellular return type
 
-Default: Distance
+Default: Distance (1)
 
+Type: Combobox
 
-Controls what cellular function returns. See [Cellular return types]() for possible options.
 
 ### Cellular jitter
 
 Default: 1.0
 
-
 Type: Float
 
 
-Maximum distance cell point can move from grid position.
+
+## Other
+
+### Version
+
+Default: \**version string*\*
+
+Displays Noise object version string eg: 
+`Noise v0.9.4 (Extension: v16, SDK: Modified DarkEdif v14 from commit 155caa97b244c4a67c40deee36fe36b871c2fcca)`

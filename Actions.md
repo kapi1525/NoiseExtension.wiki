@@ -35,7 +35,6 @@ Bigger values - more "zoomed out", smaller - more "zoomed in".
 ## Set fractal PingPong strength
 
 
-
 ## Set cellular distance function
 
 ## Set cellular return type

@@ -1,8 +1,7 @@
 
 - [Home](Home)
 
-<ul><li><details>
-<summary>ACEs</summary>
+<ul><li><details><summary>ACEs</summary>
 
 - [Actions](Actions)
 - [Expressions](Expressions)

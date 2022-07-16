@@ -8,10 +8,10 @@ TEMP_PATH="temp"
 PROJECT_PATH=`pwd`
 
 # Create/clear temp and out directories
-rm -rf "$TEMP_PATH/*"
+rm -rf "$TEMP_PATH"
 mkdir -p "$TEMP_PATH"
 
-rm -rf "$OUTPUT_PATH/*"
+rm -rf "$OUTPUT_PATH"
 mkdir -p "$OUTPUT_PATH"
 
 # Copy html help project files to tmep folder
@@ -45,6 +45,9 @@ done
 
 
 # Add other files to chm project
+echo
+echo Copying other files...
+
 FILES="img/**/*.* img/*.*"
 
 for file_path in $FILES
@@ -73,58 +76,6 @@ then
     cp "$TEMP_PATH/Noise.chm" "$OUTPUT_PATH"
 fi
 
-
-
-# Convert all md files to html and compile to chm
-
-
-# rm -rf temp
-# mkdir temp
-# cp Noise.hhc temp/Noise.hhc
-# cp Noise.hhp temp/Noise.hhp
-
-# FILES="*.md"
-# IMG_FILES="img/*.*"
-
-
-# echo Converting md to html...
-
-# for f in $FILES
-# do
-#   echo "$f"
-#   # TODO: Stop using pandoc with -s flag, include custom html body and css instead.
-
-#   input="$f"
-#   file_name="${input##*/}"
-#   file="${file_name%.*}"
-
-#   pandoc -s "$f" -o "temp/${f%.*}" --metadata title="Noise Extension - $file"
-#   # sed -i "s|.md|.html|g" "temp/${f%.*}.html"
-#   # cat "temp/${f%.*}.html" | awk '/<a href=".{1,}#/ {  }'
-#   echo "${f%.*}" >> temp/Noise.hhp
-# done
-
-# # TODO FIX THIS
-# for f in $IMG_FILES
-# do
-#   echo "$f"
-
-#   ls
-#   cp -T -r "$f" "temp/${f}" 
-
-#   echo "$f" >> temp/Noise.hhp
-# done
-
-
-# cd temp
-
-# echo
-# echo Running compiler...
-
-# chmcmd Noise.hhp
-
-
-# cd ..
 
 
 # Add a new line at the end

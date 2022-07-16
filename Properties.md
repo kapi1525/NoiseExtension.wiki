@@ -139,3 +139,4 @@ Default: \**version string*\*
 
 Displays Noise object version string eg: 
 `Noise v0.9.4 (Extension: v16, SDK: Modified DarkEdif v14 from commit 155caa97b244c4a67c40deee36fe36b871c2fcca)`
+

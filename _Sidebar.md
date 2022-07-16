@@ -2,7 +2,7 @@
 
 - [Home](Home)
 
-<ul><li><details><summary>ACEs</summary>
+<ul><li><details><summary style="cursor: pointer;">ACEs</summary>
 
 - [Actions](Actions)
 - [Expressions](Expressions)

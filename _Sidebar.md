@@ -1,19 +1,16 @@
 
-[Home](Home)
+- [Home](Home)
 
-<details>
+<ul><li><details>
 <summary>ACEs</summary>
 
 - [Actions](Actions)
-
 - [Expressions](Expressions)
 
-</details>
+</details></li></ul>
 
-[Noise types](Noise-types>)
-
-[Fractal types](Fractal-types)
-
-[Cellular distance functions](Cellular-distance-functions)
-
-[Cellular return types](Cellular-return-types)
+- [Properties](Properties)
+- [Noise types](Noise-types>)
+- [Fractal types](Fractal-types)
+- [Cellular distance functions](Cellular-distance-functions)
+- [Cellular return types](Cellular-return-types)

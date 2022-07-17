@@ -3,6 +3,7 @@
 
 # TODO: Download NoiseExtensionResources repo and embed images and other things inside chm file
 # TODO: Automaticaly convert _Sidebar.md to .hhc contents file
+# TODO: Use custom html and css instead of pandoc --standalone
 
 
 

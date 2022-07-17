@@ -32,6 +32,11 @@ FILES="*.md"
 
 for file_path in $FILES
 do
+    if [ "$file_path" == "_Sidebar.md" ]
+    then
+        break
+    fi
+
     file_name="${file_path%.*}"
 
 

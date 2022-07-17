@@ -44,24 +44,6 @@ do
 done
 
 
-# Add other files to chm project
-echo
-echo Copying other files...
-
-FILES="img/**/*.* img/*.*"
-
-for file_path in $FILES
-do
-    echo "    $file_path"
-    echo "$file_path" >> "$TEMP_PATH/Noise.hhp"
-done
-
-
-
-# Copy images to temp path
-cp -r img "$TEMP_PATH"
-
-
 
 echo
 echo Running compiler...

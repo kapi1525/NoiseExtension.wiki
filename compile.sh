@@ -1,6 +1,10 @@
 #!/bin/bash
 
 
+# TODO: Download NoiseExtensionResources repo and embed images and other things inside chm file
+# TODO: Automaticaly convert _Sidebar.md to .hhc contents file
+
+
 
 # Default temp and out directories
 OUTPUT_PATH="out"

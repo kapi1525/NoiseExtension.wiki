@@ -1,4 +1,4 @@
-<h3>
+<h2>
 
 - [Home](Home)
 
@@ -15,4 +15,4 @@
 - [Cellular distance functions](Cellular-distance-functions)
 - [Cellular return types](Cellular-return-types)
 
-</h3>
+</h2>

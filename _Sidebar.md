@@ -10,9 +10,9 @@
 </details></li></ul>
 
 - [Properties](Properties)
-- [Noise types](Noise-types)
-- [Fractal types](Fractal-types)
-- [Cellular distance functions](Cellular-distance-functions)
-- [Cellular return types](Cellular-return-types)
+- [Noise types](<Noise types>)
+- [Fractal types](<Fractal types>)
+- [Cellular distance functions](<Cellular distance functions>)
+- [Cellular return types](<Cellular return types>)
 
 </h2>

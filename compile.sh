@@ -1,9 +1,6 @@
 #!/bin/bash
 
 
-# TODO: Download NoiseExtensionResources repo and embed images and other things inside chm file
-
-
 
 # Default temp and out directories
 OUTPUT_PATH="out"
@@ -72,6 +69,15 @@ echo Converting _Sidebar.md to Noise.hhc
 
 
 
+# prepare resoruces
+    echo
+    echo 'Prepareing resources...'
+    git clone "https://github.com/kapigames/NoiseExtensionResources" "$TEMP_PATH/res"
+
+
+
+
+
 # Convert all md files to html using pandoc and put them in output path
 echo Converting Markdown files to HTML...
 
@@ -93,10 +99,9 @@ do
     echo "</body></html>" >> "$TEMP_PATH/$file_name.html"
 
     # Find and add .html to every link
-    # Never again...
-    # sed is pain...
     sed -i 's;(<a href=".+)(#.*">);\1.html\2;g' -r "$TEMP_PATH/$file_name.html"
     sed -i 's;%20; ;g' -r "$TEMP_PATH/$file_name.html"
+    sed -i 's;https://raw.githubusercontent.com/kapigames/NoiseExtensionResources/master/;res/;g' -r "$TEMP_PATH/$file_name.html"
 
     # Add files to html help project
     echo "$file_name.html" >> "$TEMP_PATH/Noise.hhp"

@@ -31,8 +31,6 @@ Noise frequency constols how much "zoomed in" or "zoomed out" are noise values.
 
 
 
----
-
 ## Fractals
 
 ### Fractal type
@@ -93,8 +91,6 @@ PingPong fractal type strength.
 
 
 
----
-
 ## Cellular
 
 ### Cellular distance function
@@ -128,8 +124,6 @@ Type: Float
 Max distance cell point can move from grid position.
 
 
-
----
 
 ## Other
 

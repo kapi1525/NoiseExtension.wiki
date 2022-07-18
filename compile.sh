@@ -20,7 +20,7 @@ mkdir -p "$OUTPUT_PATH"
 
 # Copy html help project files to tmep folder
 cp Noise.hhp "$TEMP_PATH"
-cp Noise.hhc "$TEMP_PATH"
+
 
 
 # Create HHC file from _Sidebar.md

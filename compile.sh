@@ -2,7 +2,6 @@
 
 
 # TODO: Download NoiseExtensionResources repo and embed images and other things inside chm file
-# TODO: Automaticaly convert _Sidebar.md to .hhc contents file
 # TODO: Use custom html and css instead of pandoc --standalone
 
 
@@ -24,6 +23,55 @@ cp Noise.hhp "$TEMP_PATH"
 cp Noise.hhc "$TEMP_PATH"
 
 
+# Create HHC file from _Sidebar.md
+echo Converting _Sidebar.md to Noise.hhc
+    pandoc "_Sidebar.md" --output "$TEMP_PATH/_Sidebar.hhc" --from=markdown --to=html
+
+    # TODO: Switch to something else that isnt sed
+
+    # Get rid of headers
+    sed -i 's;<.*h2>;;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+    # Convert %20 to spaces
+    sed -i 's;%20; ;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+    # Remove existing ul tags
+    sed -i 's;<ul>;;g' -r "$TEMP_PATH/_Sidebar.hhc"
+    sed -i 's;</ul>;;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+
+    # Convert links to items in table of contents
+    # TODO: Make this regex smarter and automaticaly detect links with "#something"
+    sed -i 's;<a href="(.*)">(.*)</a>;<OBJECT type="text/sitemap"><param name="Name" value="\2"/><param name="Local" value="\1.html"/></OBJECT>;g' -r -r "$TEMP_PATH/_Sidebar.hhc"
+
+    # Remove close li tags since they should not be closed in hhc or bad things hapen on windows
+    sed -i 's;</li>;;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+    # hhc format exprects capital letters in  LI and UL tags
+    sed -i 's;<li>;<LI>;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+    # Convert details and summary tags to UL
+    sed -i 's;<details>;<UL>;g' -r "$TEMP_PATH/_Sidebar.hhc"
+    sed -i 's;</details>;</UL>;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+    sed -i 's;<summary.*>;<LI><OBJECT type="text/sitemap"><param name="Name" value=";g' -r "$TEMP_PATH/_Sidebar.hhc"
+    sed -i 's;</summary>;"/></OBJECT>;g' -r "$TEMP_PATH/_Sidebar.hhc"
+
+
+    # Remove new lines
+    (tr --delete '\n' < "$TEMP_PATH/_Sidebar.hhc") > "$TEMP_PATH/__Sidebar.hhc"
+
+    # Reaarange UL and LI                                               TODO: v this                                                                    v and this
+    sed -i 's;<UL><LI><OBJECT type="text/sitemap"><param name="Name" value="ACEs"/></OBJECT>;<LI><OBJECT type="text/sitemap"><param name="Name" value="ACEs"/></OBJECT><UL>;g' -r "$TEMP_PATH/__Sidebar.hhc"
+
+    # Create final hhc file
+    echo -n '<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">' > "$TEMP_PATH/Noise.hhc"
+    echo -n '<HTML><HEAD></HEAD><BODY><OBJECT type="text/site properties"><param name="Window Styles" value="0x800025"/></OBJECT>' >> "$TEMP_PATH/Noise.hhc"
+    echo -n '<UL><LI><OBJECT type="text/sitemap"><param name="Name" value="Noise"/></OBJECT><UL>' >> "$TEMP_PATH/Noise.hhc"
+    cat "$TEMP_PATH/__Sidebar.hhc" >> "$TEMP_PATH/Noise.hhc"
+    echo -n '</UL></UL></BODY></HTML>' >> "$TEMP_PATH/Noise.hhc"
+
+
 
 # Convert all md files to html using pandoc and put them in output path
 echo Converting Markdown files to HTML...
@@ -41,7 +89,7 @@ do
 
 
     echo "    $file_path"
-    pandoc "$file_path" --output "$TEMP_PATH/$file_name.html" --metadata title="Noise - $file_name" --standalone
+    pandoc "$file_path" --output "$TEMP_PATH/$file_name.html" --metadata title="Noise - $file_name" --standalone --from=markdown --to=html
 
     # Find and add .html to every link
     # Never again...

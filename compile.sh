@@ -72,7 +72,7 @@ echo Converting _Sidebar.md to Noise.hhc
 # prepare resoruces
     echo
     echo 'Prepareing resources...'
-    git clone "https://github.com/kapigames/NoiseExtensionResources" "$TEMP_PATH/res"
+    git clone --single-branch --branch 'master' --depth 1 "https://github.com/kapigames/NoiseExtensionResources" "$TEMP_PATH/res"
 
 
 

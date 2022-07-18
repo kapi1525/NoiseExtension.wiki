@@ -2,7 +2,6 @@
 
 
 # TODO: Download NoiseExtensionResources repo and embed images and other things inside chm file
-# TODO: Use custom html and css instead of pandoc --standalone
 
 
 
@@ -18,7 +17,7 @@ mkdir -p "$TEMP_PATH"
 rm -rf "$OUTPUT_PATH"
 mkdir -p "$OUTPUT_PATH"
 
-# Copy html help project files to tmep folder
+# Copy html help project file to tmep folder
 cp Noise.hhp "$TEMP_PATH"
 
 
@@ -89,7 +88,9 @@ do
 
 
     echo "    $file_path"
-    pandoc "$file_path" --output "$TEMP_PATH/$file_name.html" --metadata title="Noise - $file_name" --standalone --from=markdown --to=html
+    echo "<html><head></head><body>" > "$TEMP_PATH/$file_name.html"
+    pandoc "$file_path" --from=markdown --to=html >> "$TEMP_PATH/$file_name.html"
+    echo "</body></html>" >> "$TEMP_PATH/$file_name.html"
 
     # Find and add .html to every link
     # Never again...

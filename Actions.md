@@ -4,6 +4,7 @@
 Sets currect seed.
 
 Parameters:
+
 - Seed
 
 
@@ -13,6 +14,7 @@ Parameters:
 Sets current noise type.
 
 Parameters:
+
 - Noise type
 
 
@@ -21,6 +23,7 @@ Parameters:
 Sets current noise frequency.
 
 Parameters:
+
 - todo
 
 
@@ -30,6 +33,7 @@ Parameters:
 Sets current fractal type.
 
 Parameters:
+
 - todo
 
 
@@ -38,6 +42,7 @@ Parameters:
 Sets current fractal octaves.
 
 Parameters:
+
 - todo
 
 
@@ -46,6 +51,7 @@ Parameters:
 Sets current fractal lacunarity.
 
 Parameters:
+
 - todo
 
 
@@ -54,6 +60,7 @@ Parameters:
 Sets current fractal gain.
 
 Parameters:
+
 - todo
 
 
@@ -62,6 +69,7 @@ Parameters:
 Sets current fractal weighted strength.
 
 Parameters:
+
 - todo
 
 
@@ -70,6 +78,7 @@ Parameters:
 Sets current fractal PingPong strength.
 
 Parameters:
+
 - todo
 
 
@@ -79,6 +88,7 @@ Parameters:
 Sets current cellular distance function.
 
 Parameters:
+
 - todo
 
 
@@ -87,6 +97,7 @@ Parameters:
 Sets current cellular return type.
 
 Parameters:
+
 - todo
 
 
@@ -95,5 +106,6 @@ Parameters:
 Sets current cellular jitter.
 
 Parameters:
+
 - todo
 

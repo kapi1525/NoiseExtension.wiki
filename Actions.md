@@ -1,42 +1,99 @@
 
-## Set Seed
+## Set seed
 
-Default: 1337
+Sets currect seed.
 
-
-Sets current seed to provided number, use [Convert string to seed]() expression to convert a text to a number.
-
-
-## Set Noise type
-
-Default: [OpenSimplex2]() (0)
+Parameters:
+- Seed
 
 
-Sets current noise type, noise type is represented as a number, take a look at [noise type expressions]() to see possible inputs.
+
+## Set noise type
+
+Sets current noise type.
+
+Parameters:
+- Noise type
 
 
-## Set Noise frequency
+## Set noise frequency
 
-Default: 0.01
+Sets current noise frequency.
 
+Parameters:
+- 
 
-Sets current noise frequency. Noise frequency controls how much "zoomed out" generated noise is.
-Bigger values - more "zoomed out", smaller - more "zoomed in".
 
 
 ## Set fractal type
 
+Sets current fractal type.
+
+Parameters:
+- 
+
+
 ## Set fractal octaves
+
+Sets current fractal octaves.
+
+Parameters:
+- 
+
 
 ## Set fractal lacunarity
 
+Sets current fractal lacunarity.
+
+Parameters:
+- 
+
+
+## Set fractal gain
+
+Sets current fractal gain.
+
+Parameters:
+- 
+
+
 ## Set fractal weighted strength
 
+Sets current fractal weighted strength.
+
+Parameters:
+- 
+
+
 ## Set fractal PingPong strength
+
+Sets current fractal PingPong strength.
+
+Parameters:
+- 
+
 
 
 ## Set cellular distance function
 
+Sets current cellular distance function.
+
+Parameters:
+- 
+
+
 ## Set cellular return type
 
+Sets current cellular return type.
+
+Parameters:
+- 
+
+
 ## Set cellular jitter
+
+Sets current cellular jitter.
+
+Parameters:
+- 
+

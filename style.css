@@ -48,7 +48,7 @@ h3, h4, h5, h6 {
 
 
 
-p {
+p, ul {
     margin-left: 4em;
     margin-right: 4em;
     margin-top: 0.5em;

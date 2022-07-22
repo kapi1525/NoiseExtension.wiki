@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta mame="generator" content="pandoc" />
+        <title>$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+
+        <!--[if lt IE 9]>
+            <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+        <![endif]-->
+    </head>
+
+    <body>
+        $for(include-before)$
+        $include-before$
+        $endfor$
+        $if(title)$
+        <div id="title-div">
+            <h1 class="title">$title$</h1>
+            $for(author)$
+            <p class="author">$author$</p>
+            $endfor$
+            $if(date)$
+            <p class="date">$date$</p>
+            $endif$
+        </div>
+        $endif$
+        $body$
+        $for(include-after)$
+        $include-after$
+        $endfor$
+    </body>
+</html>

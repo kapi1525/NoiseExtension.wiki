@@ -6,7 +6,10 @@
         <meta mame="generator" content="pandoc" />
         <title>$if(title-prefix)$$title-prefix$ – $endif$$pagetitle$</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="style.css" />
+        
+        <style>
+        ${ style.css() }
+        </style>
 
         <!--[if lt IE 9]>
             <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
@@ -20,6 +23,13 @@
         $if(title)$
         <div id="title-div">
             <h1 class="title">$title$</h1>
+        </div>
+        $endif$
+        $body$
+        $for(include-after)$
+        $include-after$
+        $endfor$
+        <div id="foot">
             $for(author)$
             <p class="author">$author$</p>
             $endfor$
@@ -27,10 +37,5 @@
             <p class="date">$date$</p>
             $endif$
         </div>
-        $endif$
-        $body$
-        $for(include-after)$
-        $include-after$
-        $endfor$
     </body>
 </html>

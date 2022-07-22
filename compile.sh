@@ -94,7 +94,7 @@ do
 
 
     echo "    $file_path"
-    pandoc "$file_path" --from=markdown --to=html >> "$TEMP_PATH/$file_name.html" --standalone --metadata title-prefix="Noise" --metadata title="$file_name" --metadata date=`date +%d.%m.%Y` --template="template.html"
+    pandoc "$file_path" --from=markdown --to=html >> "$TEMP_PATH/$file_name.html" --standalone --metadata title-prefix="Noise" --metadata title="$file_name" --metadata date=`date +%d.%m.%Y` --template="template.html" --css="style.css"
 
     # Find and add .html to every link
     sed -i 's;(<a href=".+)(#.*">);\1.html\2;g' -r "$TEMP_PATH/$file_name.html"
@@ -104,12 +104,6 @@ do
     # Add files to html help project
     echo "$file_name.html" >> "$TEMP_PATH/Noise.hhp"
 done
-
-
-
-# Add stylesheet
-cp "style.css" "$TEMP_PATH/style.css"
-echo "style.css" >> "$TEMP_PATH/Noise.hhp"
 
 
 

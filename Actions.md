@@ -21,7 +21,7 @@ Parameters:
 Sets current noise frequency.
 
 Parameters:
-- 
+- todo
 
 
 
@@ -30,7 +30,7 @@ Parameters:
 Sets current fractal type.
 
 Parameters:
-- 
+- todo
 
 
 ## Set fractal octaves
@@ -38,7 +38,7 @@ Parameters:
 Sets current fractal octaves.
 
 Parameters:
-- 
+- todo
 
 
 ## Set fractal lacunarity
@@ -46,7 +46,7 @@ Parameters:
 Sets current fractal lacunarity.
 
 Parameters:
-- 
+- todo
 
 
 ## Set fractal gain
@@ -54,7 +54,7 @@ Parameters:
 Sets current fractal gain.
 
 Parameters:
-- 
+- todo
 
 
 ## Set fractal weighted strength
@@ -62,7 +62,7 @@ Parameters:
 Sets current fractal weighted strength.
 
 Parameters:
-- 
+- todo
 
 
 ## Set fractal PingPong strength
@@ -70,7 +70,7 @@ Parameters:
 Sets current fractal PingPong strength.
 
 Parameters:
-- 
+- todo
 
 
 
@@ -79,7 +79,7 @@ Parameters:
 Sets current cellular distance function.
 
 Parameters:
-- 
+- todo
 
 
 ## Set cellular return type
@@ -87,7 +87,7 @@ Parameters:
 Sets current cellular return type.
 
 Parameters:
-- 
+- todo
 
 
 ## Set cellular jitter
@@ -95,5 +95,5 @@ Parameters:
 Sets current cellular jitter.
 
 Parameters:
-- 
+- todo
 

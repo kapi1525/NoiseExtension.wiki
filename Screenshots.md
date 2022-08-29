@@ -4,10 +4,10 @@ Note: Most of these can be combined, there are also some other properties that d
 
 ##### Table of contents
 
-[Noise types](#noise-types)
-[Fractal types](#fractal-types)
-[Cellular distance functions](#cellular-distance-functions)
-[Cellular return types](#cellular-return-types)
+[Noise types](#noise-types)  
+[Fractal types](#fractal-types)  
+[Cellular distance functions](#cellular-distance-functions)  
+[Cellular return types](#cellular-return-types)  
 
 
 ## Noise types

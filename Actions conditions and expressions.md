@@ -18,6 +18,8 @@ Sets current seed used by ["Get noise XD" expressions](#get-noise-xd).
 Parameters:
 - Integer: Seed
 
+---
+
 
 ### Set noise type
 
@@ -25,6 +27,8 @@ Sets current noise type used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters: 
 - Integer: Noise type id (use "Noise types" expressions to get ids)
+
+---
 
 
 ### Set noise frequency
@@ -34,6 +38,8 @@ Sets current noise frequency used by ["Get noise XD" expressions](#get-noise-xd)
 Parameters:
 - Float: Noise frequency
 
+---
+
 
 ### Set fractal type
 
@@ -41,6 +47,8 @@ Sets current fractal type used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters: 
 - Integer: Fractal type id (use "Fractal types" expressions to get ids)
+
+---
 
 
 ### Set fractal octaves
@@ -50,6 +58,8 @@ Sets number of octaves (noise layers) that shoud be combined into fractal.
 Parameters:
 - Integer: Number of octaves
 
+---
+
 
 ### Set fractal lacunarity
 
@@ -57,6 +67,8 @@ Sets current fractal lacunarity used by ["Get noise XD" expressions](#get-noise-
 
 Parameters:
 - Float: Lacunarity
+
+---
 
 
 ### Set fractal gain
@@ -66,6 +78,8 @@ Sets current fractal gain used by ["Get noise XD" expressions](#get-noise-xd).
 Parameters:
 - Float: Gain
 
+---
+
 
 ### Set fractal weighted strength
 
@@ -73,6 +87,8 @@ Sets current fractal weighted strength used by ["Get noise XD" expressions](#get
 
 Parameters:
 - Float: Weighted strength
+
+---
 
 
 ### Set fractal PingPong strength
@@ -83,6 +99,8 @@ No effect unless PingPong fractal type is used.
 Parameters:
 - Float: PingPong strength
 
+---
+
 
 ### Set cellular distance function
 
@@ -90,6 +108,8 @@ Sets current cellular distance function used by ["Get noise XD" expressions](#ge
 
 Parameters:
 - Integer: Cellular distance function id (use "Cellular distance functions" expressions to get ids)
+
+---
 
 
 ### Set cellular return type
@@ -99,6 +119,8 @@ Sets current cellular return type used by ["Get noise XD" expressions](#get-nois
 Parameters:
 - Integer: Cellular return type id (use "Cellular return types" expressions to get ids)
 
+---
+
 
 ### Set cellular jitter
 
@@ -106,6 +128,8 @@ Sets current cellular jitter used by ["Get noise XD" expressions](#get-noise-xd)
 
 Parameters:
 - Float: Jitter
+
+---
 
 
 
@@ -125,6 +149,8 @@ Returns current seed used by ["Get noise XD" expressions](#get-noise-xd).
 Returns:
 - Integer: Current seed
 
+---
+
 
 ### Convert string to seed
 
@@ -136,6 +162,8 @@ Parameters:
 
 Returns:
 - Integer: Valid seed that can be used with "Set seed" action.
+
+---
 
 
 ### Get noise XD
@@ -149,6 +177,8 @@ Parameters:
 
 Returns:
 - Float: Noise value between -1 and 1
+
+---
 
 
 ### Get looping noise 1D
@@ -164,6 +194,8 @@ Parameters:
 Returns:
 - Float: Noise value for set x coordinate that will loop
 
+---
+
 
 ### Noise types
 
@@ -177,6 +209,8 @@ Look at [screenshots page](Screenshots#noise-types) to see how all of these affe
 - ValueCubic
 - Value
 
+---
+
 
 ### Fractal types
 
@@ -188,6 +222,8 @@ Look at [screenshots page](Screenshots#fractal-types) to see how all of these af
 - Rigid
 - PingPong
 
+---
+
 
 ### Cellular distance functions
 
@@ -198,6 +234,8 @@ Look at [screenshots page](Screenshots#cellular-distance-functions) to see how a
 - EuclideanSq
 - Manhattan
 - Hybrid
+
+---
 
 
 ### Cellular return types

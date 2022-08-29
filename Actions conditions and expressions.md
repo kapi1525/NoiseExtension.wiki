@@ -13,7 +13,7 @@ This page with very long name describes all of Noise object Actions conditions a
 
 ### Set seed
 
-Sets current seed used by "Get noise XD" expressions.
+Sets current seed used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Integer: Seed
@@ -21,7 +21,7 @@ Parameters:
 
 ### Set noise type
 
-Sets current noise type used by "Get noise XD" expressions.
+Sets current noise type used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters: 
 - Integer: Noise type id (use "Noise types" expressions to get ids)
@@ -29,7 +29,7 @@ Parameters:
 
 ### Set noise frequency
 
-Sets current noise frequency used by "Get noise XD" expressions.
+Sets current noise frequency used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Float: Noise frequency
@@ -37,7 +37,7 @@ Parameters:
 
 ### Set fractal type
 
-Sets current fractal type used by "Get noise XD" expressions.
+Sets current fractal type used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters: 
 - Integer: Fractal type id (use "Fractal types" expressions to get ids)
@@ -53,7 +53,7 @@ Parameters:
 
 ### Set fractal lacunarity
 
-Sets current fractal lacunarity used by "Get noise XD" expressions.
+Sets current fractal lacunarity used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Float: Lacunarity
@@ -61,7 +61,7 @@ Parameters:
 
 ### Set fractal gain
 
-Sets current fractal gain used by "Get noise XD" expressions.
+Sets current fractal gain used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Float: Gain
@@ -69,7 +69,7 @@ Parameters:
 
 ### Set fractal weighted strength
 
-Sets current fractal weighted strength used by "Get noise XD" expressions.
+Sets current fractal weighted strength used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Float: Weighted strength
@@ -77,7 +77,7 @@ Parameters:
 
 ### Set fractal PingPong strength
 
-Sets current fractal PingPong strength used by "Get noise XD" expressions.
+Sets current fractal PingPong strength used by ["Get noise XD" expressions](#get-noise-xd).
 No effect unless PingPong fractal type is used.
 
 Parameters:
@@ -86,7 +86,7 @@ Parameters:
 
 ### Set cellular distance function
 
-Sets current cellular distance function used by "Get noise XD" expressions.
+Sets current cellular distance function used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Integer: Cellular distance function id (use "Cellular distance functions" expressions to get ids)
@@ -94,7 +94,7 @@ Parameters:
 
 ### Set cellular return type
 
-Sets current cellular return type used by "Get noise XD" expressions.
+Sets current cellular return type used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Integer: Cellular return type id (use "Cellular return types" expressions to get ids)
@@ -102,7 +102,7 @@ Parameters:
 
 ### Set cellular jitter
 
-Sets current cellular jitter used by "Get noise XD" expressions.
+Sets current cellular jitter used by ["Get noise XD" expressions](#get-noise-xd).
 
 Parameters:
 - Float: Jitter
@@ -120,7 +120,7 @@ Currently there are none conditions.
 
 ### Get current seed
 
-Returns current seed used by "Get noise XD" expressions
+Returns current seed used by ["Get noise XD" expressions](#get-noise-xd).
 
 Returns:
 - Integer: Current seed
@@ -168,7 +168,7 @@ Returns:
 ### Noise types
 
 These expressions return noise type ids for each noise type.
-Look at screenshots page to see how all of these affect generated noise.
+Look at [screenshots page](Screenshots#noise-types) to see how all of these affect generated noise.
 
 - OpenSimplex2
 - OpenSimplex2S
@@ -181,7 +181,7 @@ Look at screenshots page to see how all of these affect generated noise.
 ### Fractal types
 
 These expressions return fractal type ids for each fractal type.
-Look at screenshots page to see how all of these affect generated noise.
+Look at [screenshots page](Screenshots#fractal-types) to see how all of these affect generated noise.
 
 - None
 - FBm
@@ -192,7 +192,7 @@ Look at screenshots page to see how all of these affect generated noise.
 ### Cellular distance functions
 
 These expressions return cellular distance function ids for each cellular distance function.
-Look at screenshots page to see how all of these affect generated noise.
+Look at [screenshots page](Screenshots#cellular-distance-functions) to see how all of these affect generated noise.
 
 - Euclidean
 - EuclideanSq
@@ -203,7 +203,7 @@ Look at screenshots page to see how all of these affect generated noise.
 ### Cellular return types
 
 These expressions return cellular return type ids for each cellular return type.
-Look at screenshots page to see how all of these affect generated noise.
+Look at [screenshots page](Screenshots#cellular-return-types) to see how all of these affect generated noise.
 
 - CellValue
 - Distance

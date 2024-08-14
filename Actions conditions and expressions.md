@@ -1,8 +1,8 @@
 This page describes all Noise object Actions conditions and expressions (ACEs).
 
-[Actions](#actions)
-[Conditions](#conditions)
-[Expressions](#expressions)
+- [Actions](#actions)
+- [Conditions](#conditions)
+- [Expressions](#expressions)
 
 
 ## Actions
@@ -14,6 +14,7 @@ Most actions are used to update noise settings at runtime with events, those set
 ### Set noise type
 
 Parameters:
+
 - Integer: Noise type - Look: [Noise types expressions](#Noise-types)
 
 Sets current noise type that should be used.
@@ -21,71 +22,85 @@ Sets current noise type that should be used.
 ### Set noise upper range
 
 Parameters:
+
 - Float: Upper range
 
 ### Set noise lower range
 
 Parameters:
+
 - Float: Lower range
 
 ### Set noise seed
 
 Parameters:
+
 - Integer: Noise seed
 
 ### Set noise frequency
 
 Parameters:
+
 - Float: Noise frequency
 
 ### Set rotation type 3D
 
 Parameters:
+
 - Integer: Noise rotation type 3D - Look: [Rotation types 3D expressions](#Rotation-types-3D)
 
 ### Set fractal type
 
 Parameters:
+
 - Integer: Fractal type - Look: [Fractal types expressions](#Fractal-types)
 
 ### Set fractal octaves
 
 Parameters:
+
 - Integer: Fractal octaves
 
 ### Set fractal lacunarity
 
 Parameters:
+
 - Float: Fractal lacunarity
 
 ### Set fractal gain
 
 Parameters:
+
 - Float: Fractal gain
 
 ### Set fractal weighted strength
 
 Parameters:
+
 - Float: Fractal weighted strength
 
 ### Set fractal PingPong strength
 
 Parameters:
+
 - Float: Fractal PingPong strength
 
 ### Set cellular distance function
 
 Parameters:
+
 - Integer: Cellular distance function - Look: [Cellular distance functions expressions](#Cellular-distance-functions)
 
 ### Set cellular return type
 
 Parameters:
+
 - Integer: Cellular return type - Look: [Cellular return types expressions](#Cellular-return-types)
 
 ### Set cellular jitter
 
 Parameters:
+
 - Float: Cellular jitter
 
 ### Domain warp > Enable
@@ -95,31 +110,37 @@ Parameters:
 ### Domain warp > Set type
 
 Parameters:
+
 - Integer: Domain warp type - Look: [Domain warp types expressions](#Domain-warp-types)
 
 ### Domain warp > Set amplitude
 
 Parameters:
+
 - Float: Domain warp amplitude
 
 ### Domain warp > Set seed
 
 Parameters:
+
 - Float: Domain warp seed
 
 ### Domain warp > Set frequency
 
 Parameters:
+
 - Float: Domain warp frequency
 
 ### Domain warp > Set rotation type 3D
 
 Parameters:
+
 - Float: Domain warp rotation type 3D - Look: [Rotation types 3D expressions](#Rotation-types-3D)
 
 ### Domain warp > Set fractal type
 
 Parameters:
+
 - Float: Domain warp fractal type - Look: [Fractal types expressions](#Fractal-types)
 
 ### Domain warp > Set fractal octaves
@@ -130,16 +151,19 @@ Parameters:
 ### Domain warp > Set fractal lacunarity
 
 Parameters:
+
 - Float: Domain
 
 ### Domain warp > Set fractal gain
 
 Parameters:
+
 - Float: Domain warp fractal gain
 
 ### Fill surface object image with noise
 
 Parameters:
+
 - Object: Surface object
 - Float: X offset (for generated noise)
 - Float: Y offset (for generated noise)
@@ -157,11 +181,10 @@ Currently there are no conditions.
 
 ## Expressions
 
-### Get noise 3D
-### Get noise 2D
-### Get noise 1D
+### Get noise 3D/2D/1D
 
 Parameters:
+
 - Float: X
 - Float: Y
 - Float: Z
@@ -173,6 +196,7 @@ Returns noise value in specified range (by default -1 and 1) for given coordinat
 ### Get looping noise 1D
 
 Parameters:
+
 - Float: X
 - Float: X offset
 - Float: X size
@@ -184,6 +208,7 @@ Returns noise values that will loop perfectly. X offset is the begining value, X
 ### Convert string to seed
 
 Parameters:
+
 - Text: Text
 
 Return: integer
@@ -195,115 +220,111 @@ NOTE: Currently this is implemented in a stupid way that makes it potentialy beh
 
 These expressions return noise type IDs, that ID can be used in TODOLINK actions. For more info look here TODOLINK.
 
-- #### OpenSimplex2
-- #### OpenSimplex2S
-- #### Cellular
-- #### Perlin
-- #### ValueCubic
-- #### Value
+- OpenSimplex2
+- OpenSimplex2S
+- Cellular
+- Perlin
+- ValueCubic
+- Value
 
 ### Rotation types 3D
 
 These expressions return rotation type 3D IDs, that ID can be used in TODOLINK actions. For more info look here TODOLINK.
 
-- #### None
-- #### Improve XY Planes
-- #### Improve XZ Planes
+- None
+- Improve XY Planes
+- Improve XZ Planes
 
 ### Fractal types
 
 These expressions return fractal type IDs, that ID can be used in TODOLINK actions. For more info look here TODOLINK.
 
 Standard fractal types:
-- #### None
-- #### FBm
-- #### Ridged
-- #### PingPong
+
+- None
+- FBm
+- Ridged
+- PingPong
 
 Domain warp fractal types:
-- #### Domain warp progressive
-- #### Domain warp independent
+
+- Domain warp progressive
+- Domain warp independent
 
 ### Cellular distance functions
 
 These expressions return cellular distance function IDs, that ID can be used in TODOLINK actions. For more info look here TODOLINK.
 
-- #### Euclidean
-- #### EuclideanSq
-- #### Manhattan
-- #### Hybrid
+- Euclidean
+- EuclideanSq
+- Manhattan
+- Hybrid
 
 ### Cellular return types
 
 These expressions return cellular return type IDs, that ID can be used in TODOLINK actions. For more info look here TODOLINK.
 
-- #### CellValue
-- #### Distance
-- #### Distance2
-- #### Distance2Add
-- #### Distance2Sub
-- #### Distance2Mul
-- #### Distance2Div
+- CellValue
+- Distance
+- Distance2
+- Distance2Add
+- Distance2Sub
+- Distance2Mul
+- Distance2Div
 
 ### Domain warp types
 
 These expressions return domain warp type IDs, that ID can be used in TODOLINK actions. For more info look here TODOLINK.
 
-- #### OpenSimplex2
-- #### OpenSimplex2Reduced
-- #### BasicGrid
+- OpenSimplex2
+- OpenSimplex2Reduced
+- BasicGrid
 
 ### Noise settings
 
 These expressions return current noise object configuration.
 
-- #### Current seed
-- #### Current type
-- #### Current rotation type 3D
-- #### Current fractal type
-- #### Current cellular distance function
-- #### Current cellular return type
+- Current seed
+- Current type
+- Current rotation type 3D
+- Current fractal type
+- Current cellular distance function
+- Current cellular return type
 
 ### Domain warp settings
 
 These expressions return current noise object domain warp configuration.
 
-- #### Is enabled?
-- #### Current seed
-- #### Current type
-- #### Current rotation type 3D
-- #### Current fractal type
+- Is enabled?
+- Current seed
+- Current type
+- Current rotation type 3D
+- Current fractal type
 
 ### Fill surface object image flags
 
 Those flags are used with [Fill surface object image with noise](#Fill-surface-object-image-with-noise) action. Add them together to configure how the image should be filled.
 
-- #### Default flags
-    Returns: Integer (Fill red + Fill green + Fill blue)
+- Default flags
+  - Returns: Integer (Fill red + Fill green + Fill blue)
+  - Default, fill all color channels. May change in the future.
 
-    Default, fill all color channels. May change in the future.
+- Fill red
+  - Returns: Integer
+  - Fill red color channel.
 
-- #### Fill red
-    Returns: Integer
+- Fill green
+  - Returns: Integer
+  - Fill green color channel.
 
-    Fill red color channel.
+- Fill blue
+  - Returns: Integer
+  - Fill blue color channel.
 
-- #### Fill green
-    Returns: Integer
+- Fill alpha
+  - Returns: Integer
+  - Fill alpha color channel.
 
-    Fill green color channel.
-
-- #### Fill blue
-    Returns: Integer
-
-    Fill blue color channel.
-
-- #### Fill alpha
-    Returns: Integer
-
-    Fill alpha color channel.
-
-- #### Only 2D
-    Returns: Integer
-
-    Use 2D noise, "Z offset" will be ignored.
+- Only 2D
+  - Returns: Integer
+  - Use 2D noise, "Z offset" will be ignored.

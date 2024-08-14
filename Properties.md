@@ -1,135 +1,225 @@
+This page describes every Noise object property in more detail.
 
-## General
 
-### Seed
-
-Default: 1337
-
-Type: String (Integer)
-
-Seed used to generate noise values.
-Automaticaly converted to a number using ["Convert string to seed" expression](Expressions#convert-string-to-seed).
+## Noise
 
 
 ### Noise type
 
-Default: [OpenSimplex2](<Noise types#opensimplex2>) (0)
-
 Type: Combobox
 
-Algorithm used to generate noise values.
-Look [here](<Noise types#>) for more info about avaiable options.
+Default: OpenSimplex2
 
+Noise algorythm used to generate noise values.
 
-### Noise frequency
-
-Default: 0.01
+### Noise value upper range
 
 Type: Float
 
-Noise frequency constols how much "zoomed in" or "zoomed out" are noise values.
+Default: 1.0
 
+Upper range for noise values.
+
+### Noise value lower range
+
+Type: Float
+
+Default: -1.0
+
+Lower range for noise values.
+
+### Noise seed
+
+Type: String (Integer)
+
+Default: 1337
+
+Random generator seed used to generate noise. At runtime if text was imputed it will be converted to a number using TODOLINK expression.
+
+### Noise frequency
+
+Type: Float
+
+Default: 0.01
+
+Noise frequency controls how much noise is "zoomed out". Smaller values make noise more detailed by inserting more values in between.
+
+### Rotation type 3D
+
+Type: Combobox
+
+Default: None
+
+Might improve noise quality when sampling 3D noise as 2D planes.
 
 
 ## Fractals
 
-### Fractal type
 
-Default: None (0)
+### Fractal type
 
 Type: Combobox
 
-Method for combining octaves (noise layers) into a fractal.
-Look [here](<Fractal types#>) for more info about avaiable options.
+Default: None
 
+Contols how diffrent noise layers (octaves) are combined into one, when "None" is selected theres only one octave.
 
 ### Fractal octaves
 
-Default: 3
-
 Type: Integer
 
-Number of octaves (noise layers) used to create a fractal.
+Default: 3
 
+Number of noise layers (ocataves) used to create a fractal.
 
 ### Fractal lacunarity
 
-Default: 2.0
-
 Type: Float
 
-[Frequency](#noise-frequency) multiplier for octaves (noise layers).
+Default: 2.0
 
+Frequency multiplier between noise layers (octaves).
 
 ### Fractal gain
 
-Default: 0.5
-
 Type: Float
 
-Relative strength of noise from each octave compare to the last.
+Default: 0.5
 
+The relative strength of noise from each layer when compared to the last.
 
 ### Fractal weighted strength
 
-Default: 0.0
-
 Type: Float
 
-Weight for octaves, higher values decreases impact of higher octaves.
+Default: 0.0
 
-Note: Kepp input between 0.0 and 1.0, or noise values may be outside -1.0 and 1.0 range.
-
+Weight for octaves, higher values decrease impact of higher octaves. Keep between 0.0 and 1.0 otherwise Noise output may be outside specified range.
 
 ### Fractal PingPong strength
 
-Default: 2.0
-
 Type: Float
+
+Default: 2.0
 
 PingPong fractal type strength.
 
 
-
 ## Cellular
+
 
 ### Cellular distance function
 
-Default: [EuclideanSq](<Cellular distance functions#euclideansq>) (1)
-
 Type: Combobox
 
-Function used to create a cell for a given point.
+Default: EuclideanSq
 
-Note: Only works with noise type [cellular](<Noise types#cellular>), no effect otherwise.
-
+Function used to create a cell for a given point. Only noise type "Cellular".
 
 ### Cellular return type
 
-Default: [Distance](<Cellular return types#distance>) (1)
-
 Type: Combobox
 
-Controls what cellular function returns.
+Default: Distance
 
-Note: Only works with noise type [cellular](<Noise types#cellular>), no effect otherwise.
-
+What value should cellular function return. Only noise type "Cellular".
 
 ### Cellular jitter
 
+Type: Float
+
 Default: 1.0
+
+Maximum distance cell point can move from grid position. When set to 0 cells will create perfect grid. Only noise type "Cellular".
+
+
+## Domain warp
+
+
+### Domain warp type
+
+Type: Combobox
+
+Default: Disabled
+
+Algorythm for generating noise thats used to warp returned noise values, creating more random results. Note: Enabling this will generate noise 2 times, meaning it could have some impact on performance but it does'nt matter much as Fusion's event system is almost always the bottleneck.
+
+### Domain warp amplitude
 
 Type: Float
 
-Max distance cell point can move from grid position.
+Default: 1.0
 
+Maximum warp distance.
+
+### Domain warp seed
+
+Type: String (Integer)
+
+Default: 1337
+
+Random generator seed used to generate noise for domain warp. At runtime if text was imputed it will be converted to a number using TODOLINK expression.
+
+### Domain warp frequency
+
+Type: Float
+
+Default: 0.01
+
+Noise frequency controls how much noise is "zoomed out". Smaller values make noise more detailed by inserting more values in between.
+
+### Domain warp rotation type 3D
+
+Type: Combobox
+
+Default: None
+
+Might improve noise quality when sampling 3D noise as 2D planes.
+
+
+## Domain warp fractals
+
+
+### DW fractal type
+
+Type: Combobox
+
+Default: None
+
+Contols how diffrent noise layers (octaves) are combined into one, when "None" is selected theres only one octave. For domain warp there are two unique fractal types.
+
+### DW fractal octaves
+
+Type: Integer
+
+Default: 3
+
+Number of noise layers (ocataves) used to create a fractal.
+
+### DW fractal lacunarity
+
+Type: Float
+
+Default: 2.0
+
+Frequency multiplier between noise layers (octaves).
+
+### DW fractal gain
+
+Type: Float
+
+Default: 0.5
+
+The relative strength of noise from each layer when compared to the last.
 
 
 ## Other
 
+
 ### Version
 
-Default: \**version string*\*
+Type: String
 
-Displays Noise object version string eg: 
-`Noise v0.9.4 (Extension: v16, SDK: Modified DarkEdif v14 from commit 155caa97b244c4a67c40deee36fe36b871c2fcca)`
+Default: -
+
+String containing version number, internal version id, DarkEdif sdk version number (and its commit hash if its not a final version)

@@ -1,5 +1,12 @@
 This page describes every Noise object property in more detail.
 
+- [Noise](#noise)
+- [Fractals](#fractals)
+- [Cellular](#cellular)
+- [Domain warp](#domain-warp)
+- [Domain warp fractals](#domain-warp-fractals)
+- [Other](#other)
+
 
 ## Noise
 
@@ -20,7 +27,7 @@ Type: Float
 
 Default: 1.0
 
-Upper range for noise values, that are returned from ["Get noise 3D/2D/1D"](actions-conditions-expressions#get-noise-3d2d1d) expressions.
+Upper range for noise values, that are returned from ["Get noise 3D/2D/1D"](actions-conditions-and-expressions#get-noise-3d2d1d) expressions.
 
 ---
 
@@ -30,7 +37,7 @@ Type: Float
 
 Default: -1.0
 
-Lower range for noise values, that are returned from ["Get noise 3D/2D/1D"](actions-conditions-expressions#get-noise-3d2d1d) expressions.
+Lower range for noise values, that are returned from ["Get noise 3D/2D/1D"](actions-conditions-and-expressions#get-noise-3d2d1d) expressions.
 
 ---
 
@@ -40,7 +47,7 @@ Type: String (Integer)
 
 Default: 1337
 
-Random generator seed used to generate noise. At runtime if text was imputed it will be converted to a number using ["Convert string to seed"](actions-conditions-expressions#convert-string-to-seed) expression.
+Random generator seed used to generate noise. At runtime if text was imputed it will be converted to a number using ["Convert string to seed"](actions-conditions-and-expressions#convert-string-to-seed) expression.
 
 ---
 

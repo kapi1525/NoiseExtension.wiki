@@ -1,4 +1,4 @@
-# Exporter support and notes
+# ![icon](https://raw.githubusercontent.com/kapi1525/NoiseExtensionResources/master/Icon.png) Noise object - Exporter support and notes
 
 ## Notes for all platforms
 

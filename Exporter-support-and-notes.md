@@ -18,13 +18,12 @@
 - HTML port was made with webassembly, your browser needs to support it. [All modern ones do](https://caniuse.com/wasm).
 - Due to how JavaScript handles numbers, values returned will not be exactly the same but they should be VERY close. If thats not the case, [report an issue](https://github.com/kapi1525/NoiseExtension/issues).
 - Surface object integration is implemented and works with [this surface port](https://github.com/Oviglo/F2-Surface-HTML5).
-- ~~Sandbox example UI is broken right now.~~ Fixed in v1.2 beta 2.
 
 ### HTML Final project builds
 
-- To get them working use build 296.1 or newer.
-- Download google closure compiler from [here](https://mvnrepository.com/artifact/com.google.javascript/closure-compiler): select one of the artifacts and download a .jar file.
-- After you put that jar somewhere. Open Fusion, go to "Tools" > "Preferences" in the menu bar. Go to the "General" tab, select "HTML5 exporter" from the list at the bottom and change "Closure compiler pathname" to point to that .jar you downloaded.
+- To get them working you need Fusion build 296.1 or newer.
+- Download google closure compiler from [here](https://mvnrepository.com/artifact/com.google.javascript/closure-compiler): select one of the artifacts and download a .jar file (Tested with `v20251216`, but newer versions *should* work fine).
+- After you put that jar somewhere. Open Fusion, in the menu bar, go to "Tools" > "Preferences". Go to the "General" tab, select "HTML5 exporter" from the list at the bottom and change "Closure compiler pathname" to point to that .jar you downloaded.
 
 ---
 
